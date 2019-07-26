@@ -1,8 +1,8 @@
 # Requirements
 ## Web servers and PHP
-* VMSS is developed on nginx using PHP 7.3.1 and certain features require the usage of PHP 7.3 or newer.
+* VMSS is developed on nginx using PHP 7.2 and certain features require the usage of PHP 7.2 or newer.
 * VMSS should work on other web servers if URL rewriting is properly configured (on nginx, use try_files to point requests to index.php)
-* VMSS partially won't work on PHP versions prior to PHP 7.3 and they aren't officially supported.
+* VMSS should work on PHP 7.x, but versions older than 7.2 aren't officially supported.
 ## Databases
 * VMSS uses PDO and standard SQL queries, so it should work on any PDO-supported SQL database. We suggest using MariaDB or PostgreSQL.
 
