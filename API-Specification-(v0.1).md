@@ -24,6 +24,7 @@ If an auth error occurred:
 Usage: `/auth/PUBLICKEY/SECRETKEY/auto`
 
 Generates a nonce for API access and redirects you to the upload endpoint with that nonce or prints an error if an auth error occurred.
+
 **Return type: Redirect or JSON error response**
 
 ### `/auth/PUBLICKEY/SECRETKEY/url`
