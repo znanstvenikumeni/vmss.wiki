@@ -15,17 +15,17 @@ The user PDO should use while authenticating (leave empty if it's not set)
 The database VMSS should use
 ### `database/charset`
 The charset of the database
-## env
+## `env`
 The environment VMSS is running in. This can be either `dev` or `prod`: using dev shows more error/debug data to the clients.
-## hash
+## `hash`
 The (int) value of the hashing algorithm to be used with password_hash (for instance, if you need to use PASSWORD_BCRYPT, you can get this with `echo (int)PASSWORD_BCRYPT;`
-## autoExpireNoncesAfter
+## `autoExpireNoncesAfter`
 Should nonces autoexpire? -1 if not, the number of seconds of validity if yes. (This isn't being currently used by VMSS, but will be in the future)
-## urlbase
+## `urlbase`
 The URL to the root of your VMSS installation (without a trailing slash)
-## queueKey
+## `queueKey`
 The key that must be used for queue manipulation.
-## allowedTypes
+## `allowedTypes`
 The extensions you allow to be uploaded, as an array, without a leading dot.
-## convertActions
+## `convertActions`
 What actions should VMSS add to the queue when a video is uploaded? Currently, all the supported actions are listed in sample.config.json.
