@@ -1,8 +1,10 @@
 # Endpoints
 ## `/auth`
-Usage: `/auth/PUBLICKEY/SECRETKEY`
+Usage: `/auth/PUBLICKEY/SECRETKEY[/OPTIONS]`
 
 Generates a nonce for API access.
+
+### `/auth/PUBLICKEY/SECRETKEY`
 
 **Return type: JSON**
 
@@ -16,6 +18,21 @@ If a nonce was successfully issued:
 If an auth error occurred:
 
 `{"error":"Access forbidden."}`
+
+### `/auth/PUBLICKEY/SECRETKEY/auto`
+
+Usage: `/auth/PUBLICKEY/SECRETKEY/auto`
+
+Generates a nonce for API access and redirects you to the upload endpoint with that nonce or prints an error if an auth error occurred.
+**Return type: Redirect or JSON error response**
+
+### `/auth/PUBLICKEY/SECRETKEY/url`
+
+Usage: `/auth/PUBLICKEY/SECRETKEY/url`
+
+Generates a nonce for API access and echoes the URL to the upload endpoint with that nonce or an error response if an auth error has occurred.
+
+**Return type: String (URL) or JSON error response**
 
 ## `/upload`
 Usage: `/upload/PUBLICKEY/NONCE`
