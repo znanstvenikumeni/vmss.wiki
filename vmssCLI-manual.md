@@ -2,6 +2,9 @@ vmssCLI is a console (terminal) application that serves as a companion for VMSS,
 
 The tools available in vmssCLI are listed here 
 
+# `./vmssCLI.php queue`
+Handle all queue actions in a procedural fashion.
+
 # `./vmssCLI.php generateSecret`
 
 Generates a secret and a hash for database storage.
