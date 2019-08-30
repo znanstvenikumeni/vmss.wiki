@@ -4,6 +4,8 @@
 * VMSS should work on other web servers if URL rewriting is properly configured (on nginx, use try_files to point requests to index.php)
 * VMSS should work on PHP 7.x, but versions older than 7.3 aren't officially supported.
 * VMSS must be able to use the PHP exec() command.
+* VMSS must be able to set CORS headers and respond to OPTIONS requests.
+
 ## CLI tools, libraries and etc
 * VMSS requires these tools:
   * ffmpeg for video conversions (which should be included in the path)
