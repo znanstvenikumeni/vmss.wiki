@@ -82,6 +82,10 @@ For an invalid vmssID:
 
 ## `/queue`
 
+### v0.2
+The queue endpoint is no longer functional in API v0.2 - use `./vmssCLI.php queue` instead. It will be removed in v0.3.
+
+### v0.3
 Usage: `/queue/QUEUEKEY`
 
 Starts execution of the next task in the queue if the QUEUEKEY is valid.
@@ -91,6 +95,12 @@ Cron a request to this endpoint for automatic queue handling.
 **Return type: (empty response)**
 
 ## `/markAsDone`
+
+### v0.2
+
+The markAsDone endpoint has been deprecated in v0.2. It will be removed in v0.3, as automatic queue handling is introduced.
+
+### v0.1 
 
 Usage: `/markAsDone/QUEUEID/VMSSID/FILENAME/RESOLUTION/FORMAT/QUEUEKEY`
 
