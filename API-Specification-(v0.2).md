@@ -85,7 +85,7 @@ For an invalid vmssID:
 ### v0.2
 The queue endpoint is no longer functional in API v0.2 - use `./vmssCLI.php queue` instead. It will be removed in v0.3.
 
-### v0.3
+### v0.1
 Usage: `/queue/QUEUEKEY`
 
 Starts execution of the next task in the queue if the QUEUEKEY is valid.
