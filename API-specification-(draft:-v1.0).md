@@ -85,6 +85,9 @@ For an invalid vmssID:
 
 ## `/queue`
 
+### v1.0
+Removed.
+
 ### v0.2
 The queue endpoint is no longer functional in API v0.2 - use `./vmssCLI.php queue` instead. It will be removed in v0.3.
 
@@ -98,6 +101,9 @@ Cron a request to this endpoint for automatic queue handling.
 **Return type: (empty response)**
 
 ## `/markAsDone`
+
+### v1.0
+Removed
 
 ### v0.2
 
