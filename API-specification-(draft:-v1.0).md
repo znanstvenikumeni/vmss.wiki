@@ -1,5 +1,5 @@
 # About this document
-We're currently working on vmss 1.0, which will introduce some changes to the API. While we're working on vmsss 1.0, we'll be documenting API changes here.
+We're currently working on vmss 1.0, which will introduce some changes to the API. While we're working on vmss 1.0, we'll be documenting API changes here.
 
 # Endpoints
 ## `/auth`
